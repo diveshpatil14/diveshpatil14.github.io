@@ -28,6 +28,4 @@ GitHub's official documentation: https://docs.github.com/en/pages/quickstart
 - `app.js` — project filters, case study dialogs and mobile navigation.
 - `profile.webp` — original graduation photograph, displayed with a CSS crop.
 
-## Future updates
 
-Edit `projects.js` to add or update case studies. Update contact and education details in `index.html`. Replace the photo only with your own chosen image. Once you have completed your CV, add its PDF to the repository and a download link to `index.html`.
